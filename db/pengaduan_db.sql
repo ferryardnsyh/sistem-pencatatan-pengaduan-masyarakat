@@ -67,10 +67,10 @@ CREATE TABLE `users` (
 --
 
 INSERT INTO `users` (`id`, `nama`, `email`, `password`, `role`, `created_at`) VALUES
-(1, 'Admin', 'admin@gmail.com', '827ccb0eea8a706c4c34a16891f84e7b', 'admin', '2026-03-16 07:42:57'),
-(2, 'ferry', 'ferry@gmail.com', 'e10adc3949ba59abbe56e057f20f883e', 'masyarakat', '2026-03-16 07:51:17'),
-(3, 'Sani', 'sani@gmail.com', '65a9cd9974d093358542d7218e859c42', 'masyarakat', '2026-03-16 10:03:08'),
-(4, 'adit', 'adit@gmail.com', '202cb962ac59075b964b07152d234b70', 'masyarakat', '2026-04-13 11:18:42');
+(1, 'Admin', 'admin@gmail.com', '123', 'admin', '2026-03-16 07:42:57'),
+(2, 'ferry', 'ferry@gmail.com', '001', 'masyarakat', '2026-03-16 07:51:17'),
+(3, 'Sani', 'sani@gmail.com', '013', 'masyarakat', '2026-03-16 10:03:08'),
+(4, 'adit', 'adit@gmail.com', '018', 'masyarakat', '2026-04-13 11:18:42');
 
 --
 -- Indexes for dumped tables
